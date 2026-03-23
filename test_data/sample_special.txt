@@ -1,0 +1,12 @@
+Hello! @#$%^&*() World
+Special characters: !@#$%^&*()_+-=[]{}|;':\",./<>?
+Mixed content: 中文!English123@测试#456
+
+Line with tabs:	Tab1	Tab2	Tab3
+Multiple   spaces   between   words
+
+Emoji test: 😀 🎉 🚀 💻
+HTML tags: <div>test</div> <p>paragraph</p>
+URLs: https://example.com http://test.org
+
+End of special characters test.

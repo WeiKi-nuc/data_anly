@@ -1,0 +1,4 @@
+﻿UTF-8 BOM Test File
+This file has UTF-8 BOM encoding.
+中文测试内容。
+End of file.

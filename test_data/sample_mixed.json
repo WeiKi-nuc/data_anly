@@ -1,0 +1,7 @@
+{
+    "name": "测试文档",
+    "text": "This is mixed content with 中文和English. It has some special chars!@#$%",
+    "content": "Another field with more text. Let's see how the JSON processing works.",
+    "number": 123,
+    "list": ["item1", "item2", "item3"]
+}

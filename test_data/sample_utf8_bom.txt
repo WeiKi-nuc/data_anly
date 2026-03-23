@@ -1,0 +1,3 @@
+﻿This is UTF-8 BOM encoded file.
+It should be detected correctly.
+中文测试123...

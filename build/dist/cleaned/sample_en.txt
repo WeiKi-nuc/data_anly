@@ -1,0 +1,3 @@
+the quick brown fox jumps over the lazy dog this is a sample english text file for testing purposes it contains multiple sentences and words that will be used to test the text analysis tool
+natural language processing nlp is a subfield of linguistics computer science and artificial intelligence concerned with the interactions between computers and human language it focuses on how to program computers to process and analyze large amounts of natural language data
+the result is a computer capable of understanding the contents of documents including the contextual nuances of the language within them the technology can then accurately extract information and insights contained in the documents as well as categorize and organize the documents themselves

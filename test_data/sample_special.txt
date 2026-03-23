@@ -1,0 +1,16 @@
+这是一段包含特殊字符的测试文本！@#$%^&*()_+-=[]{}|;':",./<>?
+
+Special characters test: The quick @brown# fox $jumps% over^ the &lazy* dog( )_+ = [ ] { } | \ ; ' : " , . / < > ?
+
+换行符测试：
+第一行内容
+第二行内容
+第三行内容
+
+Multiple    spaces    between    words.
+
+TAB	characters	here.
+
+Unicode测试：αβγδε ζηθικ λμνξο πρστυ φχψω
+
+Emoji测试：😀 🎉 🚀 💻 📊

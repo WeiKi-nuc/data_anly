@@ -1,0 +1,11 @@
+{
+    "title": "混合内容测试",
+    "description": "This is a mixed Chinese and English content file for testing.",
+    "content": "Hello 世界! This is a test 测试内容. FastAPI is 很快的框架.",
+    "metadata": {
+        "author": "Test User",
+        "created": "2024-01-01",
+        "tags": ["test", "sample", "mixed"]
+    },
+    "text": "apple banana apple cherry apple banana cherry date fig grape"
+}

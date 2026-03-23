@@ -1,0 +1,9 @@
+Hello World! This is a sample English text file.
+It contains multiple lines and some punctuation marks.
+We will use it to test the text analysis tool.
+
+The quick brown fox jumps over the lazy dog.
+Python is a powerful programming language.
+FastAPI makes API development fast and easy.
+
+End of sample text.

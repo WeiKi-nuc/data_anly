@@ -1,0 +1,12 @@
+{
+    "title": "混合内容测试文件",
+    "description": "This is a mixed content JSON file for testing purposes.",
+    "text": "这是一段中英文混合的文本内容。The quick brown fox jumps over the lazy dog. 测试文本分析工具的处理能力。",
+    "content": "Additional content field with more text. 更多中文内容用于测试。",
+    "metadata": {
+        "author": "Test User",
+        "date": "2024-01-15",
+        "language": "mixed"
+    },
+    "tags": ["test", "测试", "sample", "示例"]
+}

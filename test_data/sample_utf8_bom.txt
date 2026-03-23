@@ -1,0 +1,5 @@
+﻿This is a UTF-8-BOM encoded file for testing encoding detection.
+The file starts with a BOM (Byte Order Mark) character.
+UTF-8-BOM files have the bytes EF BB BF at the beginning.
+
+这段文本用于测试编码检测功能。UTF-8-BOM 编码的文件在开头包含 BOM 标记。

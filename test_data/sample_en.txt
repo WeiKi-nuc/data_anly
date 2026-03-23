@@ -1,0 +1,7 @@
+The quick brown fox jumps over the lazy dog.
+This is a sample English text file for testing purposes.
+It contains multiple lines and some punctuation marks!
+Let's see how the cleaning process works with this text.
+The DATA CLEANER should remove all special characters and convert to lowercase.
+Testing 123... Testing 456...
+Hello World! Hello World! Hello World!
